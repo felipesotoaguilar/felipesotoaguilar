@@ -1,6 +1,6 @@
 # ¡Hola, soy Felipe! 👋
 
-**Analista de Datos | Power BI · SQL · Python · Excel · IA**
+**Analista de Datos | Power BI · SQL · Python · Excel · IA**<br>
 *Data Analyst | Power BI · SQL · Python · Excel · AI*
 
 📍 Valparaíso, Chile · 🔎 Busco trabajo como analista de datos o BI (remoto o híbrido) · 🗣️ Español nativo · Inglés C2
