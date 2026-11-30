@@ -18,9 +18,9 @@ Proyectos de portafolio con datos sintéticos.
 
 ## Herramientas
 ![Excel](https://img.shields.io/badge/Excel-Avanzado-217346?logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-Avanzado-F2C811?logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-An%C3%A1lisis_de_datos-4479A1?logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-An%C3%A1lisis_de_datos-3776AB?logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-Avanzado-F2C811?logo=powerbi&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Avanzado-4479A1?logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Intermedio-3776AB?logo=python&logoColor=white)
 
 ## Formación y certificaciones
 - Career Accelerator en Análisis de Datos "Data to Work" · IPS DATAX (2025–2026)
